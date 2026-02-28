@@ -1,0 +1,1 @@
+Here's the functions we desire to be able to use after the prologue
